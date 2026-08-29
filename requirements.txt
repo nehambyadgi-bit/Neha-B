@@ -1,0 +1,5 @@
+streamlit>=1.30
+python-dotenv>=1.0
+pytest>=7.0
+# openai is optional — only needed if you add a real API key (see README).
+# openai>=1.0
